@@ -42,3 +42,4 @@
 | Shovel | Visually references the shovel used by Shovel Knight | Визуальная отсылка к лопате протагониста из Shovel Knight. |
 | The Specimen | Visually references Dorohedoro | Визуальная отсылка к Дорохедоро. |
 | Toxic Egg | Visually references Alien | Визуальная отсылка к фильму Чужой. |
+|Dolly's Mirror | References Dolly, the first cloned sheep. | Отсылка к овце [Долли](https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%BB%D0%B8_(%D0%BE%D0%B2%D1%86%D0%B0)), первому в мире клонированному млекопитающему |
